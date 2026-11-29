@@ -1,0 +1,191 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1394",
+  "title": "Department of Business and Professional Regulation",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "alcoholic beverages and tobacco",
+    "executive branch",
+    "labor",
+    "motor vehicles",
+    "regulation of professions and occupations",
+    "subject index"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Department of Business and Professional Regulation;  Revising the primary investigative, enforcement, and prosecutorial responsibilities of law enforcement officers appointed by the Division of Alcoholic Beverages and Tobacco within the Department of Business and Professional Regulation; revising the lists of persons or entities that may request copies of certain documentation relied on by an employer to verify a new employee\u2019s employment eligibility to include the department; revising a provision prohibiting talent agencies from sending or causing to be sent any employee or minor to certain locations for certain purposes; providing that a public lodging establishment or public food service establishment that distributes or sells hemp extract in violation of the state hemp program is subject to specified penalties, etc."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026-sb1394"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-01-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "Referred to Regulated Industries; Appropriations Committee on Agriculture, Environment, and General Government; Rules",
+      "date": "2026-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "Introduced",
+      "date": "2026-01-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "Died in Regulated Industries",
+      "date": "2026-03-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Martin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Martin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "S 1394 Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/1394/BillText/Filed/HTML",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/1394/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [
+    {
+      "publication": "Florida Statues",
+      "citation": "20.165",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/20.165"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "316.193",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/316.193"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "448.09",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/448.09"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "448.095",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/448.095"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "468.412",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/468.412"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "509.261",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/509.261"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "559.79",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/559.79"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "569.006",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/569.006"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026/1394/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-25T10:12:46Z",
+    "text_extraction_latest_update": "2026-07-25T12:10:10.994114Z"
+  }
+}

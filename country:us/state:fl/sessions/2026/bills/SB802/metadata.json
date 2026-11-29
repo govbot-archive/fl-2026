@@ -1,0 +1,122 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 802",
+  "title": "Public Officers and Employees",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "electors and elections",
+    "subject index"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Public Officers and Employees;  Requiring that, beginning on a specified date, secretaries and executive directors of departments, chief administrative officers of certain units of state government, members of commissions and licensing boards, chairs of governing boards or certain chief executives of certain statewide entities, or any persons appointed to hold state office in the executive branch of state government be United States citizens and residents of this state; providing that such an office is automatically deemed vacant if the person holding that office does not meet certain requirements; requiring the Commission on Ethics to investigate certain lobbyists or principals who make prohibited expenditures, etc."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026-sb802"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2025-12-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Referred to Governmental Oversight and Accountability; Appropriations Committee on Agriculture, Environment, and General Government; Rules",
+      "date": "2025-12-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Introduced",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Died in Governmental Oversight and Accountability",
+      "date": "2026-03-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mayfield",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mayfield\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "S 802 Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/802/BillText/Filed/HTML",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/802/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026/802/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-25T10:12:44Z",
+    "text_extraction_latest_update": "2026-07-25T10:31:40.302641Z"
+  }
+}

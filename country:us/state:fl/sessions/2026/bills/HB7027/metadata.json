@@ -1,0 +1,726 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB 7027",
+  "title": "Florida Statutes",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "(adopted)",
+    "(vetoed)",
+    "aviation",
+    "civil practice and procedure",
+    "commercial relations",
+    "electors and elections",
+    "industry",
+    "motor vehicles",
+    "public business",
+    "public lands and property",
+    "public officers, employees, and records",
+    "real and personal property",
+    "relations",
+    "state organization",
+    "subject index",
+    "vessels"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Florida Statutes;  Deletes provisions that have expired, have become obsolete, have served their purpose, or have been impliedly repealed or superseded; replaces incorrect cross-references & citations; corrects grammatical, typographical, & like errors; removes inconsistencies, redundancies, & unnecessary repetition in statutes; & improves clarity of statutes & facilitates their correct interpretation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026-hb7027"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Bill referred to House Calendar",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "1st Reading (Original Filed Version)",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Added to Second Reading Calendar",
+      "date": "2026-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Bill added to Special Order Calendar (2/19/2026)",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Added to Second Reading Calendar",
+      "date": "2026-02-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    },
+    {
+      "description": "Laid on Table, refer to SB 104",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "deferral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:44Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rules & Ethics Committee",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Rules & Ethics Committee\"}"
+    },
+    {
+      "name": "Borrero",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Borrero\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "H 7027 Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/7027/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Bill Analysis -- Rules & Ethics Committee (Post-Meeting) (4/16/2026 12:25 PM)",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/7027/Analyses/h7027z1.REC.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [
+    {
+      "publication": "Florida Statues",
+      "citation": "7.03",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.03"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "7.05",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.05"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "7.16",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.16"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "7.38",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.38"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "7.42",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.42"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "7.54",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.54"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "7.58",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.58"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "7.66",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/7.66"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "82.036",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/82.036"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "100.371",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/100.371"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "112.19",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/112.19"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "112.191",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/112.191"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "112.22",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/112.22"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "125.01055",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/125.01055"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "166.04151",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/166.04151"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "202.34",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/202.34"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "212.08",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/212.08"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "212.099",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/212.099"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "212.13",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/212.13"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "258.004",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/258.004"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "288.062",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/288.062"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "316.193",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/316.193"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "327.4111",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/327.4111"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "330.41",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/330.41"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "332.136",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/332.136"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "338.26",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/338.26"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "388.46",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/388.46"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "391.026",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/391.026"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "394.4575",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/394.4575"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "400.126",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/400.126"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "400.191",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/400.191"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "409.910",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/409.910"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "409.979",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/409.979"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "427.703",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/427.703"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "429.55",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/429.55"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "445.004",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/445.004"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "497.271",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/497.271"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "570.321",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/570.321"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "599.012",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/599.012"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "679.3171",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/679.3171"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "679.613",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/679.613"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "718.111",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/718.111"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "718.112",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/718.112"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "718.501",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/718.501"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "718.503",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/718.503"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "719.106",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/719.106"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "720.303",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/720.303"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "782.071",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/782.071"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "782.072",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/782.072"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "790.052",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/790.052"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "823.11",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/823.11"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "836.13",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/836.13"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "893.03",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/893.03"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "914.27",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/914.27"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.111",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.111"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.115",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.115"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "921.0022",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/921.0022"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "934.255",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/934.255"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "945.42",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/945.42"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "945.485",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/945.485"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "951.27",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/951.27"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "984.151",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/984.151"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "984.19",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/984.19"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "984.21",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/984.21"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "1003.27",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/1003.27"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "1008.25",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/1008.25"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "1011.61",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/1011.61"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "1012.552",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/1012.552"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026/7027/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-25T10:12:44Z",
+    "text_extraction_latest_update": "2026-07-25T11:48:54.645898Z"
+  }
+}

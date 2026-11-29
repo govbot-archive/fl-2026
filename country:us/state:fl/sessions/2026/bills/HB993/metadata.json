@@ -1,0 +1,158 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB 993",
+  "title": "Informed Consent for Assisted Reproductive Technology",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "domestic relations",
+    "subject index"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Informed Consent for Assisted Reproductive Technology;  Revises requirements for written disposition agreements required between commissioning couple & treating physician; prohibits health care providers from performing in vitro fertilization without first obtaining informed consent from commissioning couple; requires that such informed consent be obtained each time new in vitro fertilization cycle is undertaken; specifies requirements for informed consent form; requires health care providers to enter into disposition agreement with patients; specifies requirements for such agreements; prohibits health care providers from discarding embryos for nonpayment unless certain conditions are met; requires health care providers to disclose their policies and refer patients to facilities whose policies align with patients' elections; requires health care providers to provide certain disclosures within specified timeframe, with exception; requires health care providers to provide informed consent in patient's primary language or with qualified interpreter; requires informed consent form to state whether interpreter was used; requires health care providers to offer patients opportunity to ask questions & withdraw consent without penalty at any time before embryo transfer; requires health care providers to retain certain records for specified timeframe; requires health care providers to provide patients copy of their records upon request within specified timeframe; provides for disciplinary action."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026-hb993"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-01-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "Referred to Health Professions & Programs Subcommittee",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "Referred to Health & Human Services Committee",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "Now in Health Professions & Programs Subcommittee",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "1st Reading (Original Filed Version)",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    },
+    {
+      "description": "Died in Health Professions & Programs Subcommittee",
+      "date": "2026-03-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:46Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Persons-Mulicka",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Persons-Mulicka\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "H 993 Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/993/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [
+    {
+      "publication": "Florida Statues",
+      "citation": "456.072",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/456.072"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "742.17",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/742.17"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026/993/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-25T10:12:46Z",
+    "text_extraction_latest_update": "2026-07-25T11:21:05.099708Z"
+  }
+}

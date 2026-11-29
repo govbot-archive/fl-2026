@@ -1,0 +1,108 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SPB 7014",
+  "title": "OGSR/Department of Legal Affairs",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "OGSR/Department of Legal Affairs;  Amending a provision which provides an exemption from public records requirements for information received by the Department of Legal Affairs pursuant to an investigation by the department or a law enforcement agency of violations by certain social media platforms; extending the date for future legislative review and repeal of the exemption, etc."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "Submitted for consideration by Commerce and Tourism",
+      "date": "2025-12-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2025-12-02T09:46:35Z"
+      }
+    },
+    {
+      "description": "On Committee agenda-- Commerce and Tourism, 12/10/25, 11:30 am, 110 Senate Building",
+      "date": "2025-12-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2025-12-02T09:46:35Z"
+      }
+    },
+    {
+      "description": "Submitted as Committee Bill and Reported Favorably by Commerce and Tourism; YEAS 8 NAYS 0",
+      "date": "2025-12-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2025-12-11T12:29:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Commerce and Tourism",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Commerce and Tourism\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "S 7014 pb",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/7014/BillText/pb/HTML",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/7014/BillText/pb/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Bill Analysis -- Commerce and Tourism (Pre-Meeting) (12/9/2025 11:34 AM)",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/7014/Analyses/2026s07014.pre.cm.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026/7014/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2025-12-11T12:29:20Z"
+  }
+}

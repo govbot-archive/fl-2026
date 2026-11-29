@@ -1,0 +1,132 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HR 8083",
+  "title": "Qu\u00e9bec",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [
+    "(adopted)"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Qu\u00e9bec;  Recognizes the importance of business, trade, tourism, and cultural cooperation between Florida and Quebec."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026-hr8083"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-07T19:59:40Z"
+      }
+    },
+    {
+      "description": "1st Reading (Original Filed Version)",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-07T19:59:40Z"
+      }
+    },
+    {
+      "description": "Placed on Ceremonial Resolutions Calendar - Publication only",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-07T19:59:40Z"
+      }
+    },
+    {
+      "description": "Read 2nd time",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-07T19:59:40Z"
+      }
+    },
+    {
+      "description": "Adopted by Publication",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-07T19:59:40Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "LaMarca",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"LaMarca\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "H 8083 Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/8083/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026/8083/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "scrape_warnings": [
+      "HouseSearchPage was rejected (bot detection) after exhausting retries, will retry on next nightly run: Response was rejected (4x) by accept_response: <Response [200]>"
+    ]
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-08-07T19:59:40Z",
+    "text_extraction_latest_update": "2026-08-07T20:01:58.857472Z"
+  }
+}

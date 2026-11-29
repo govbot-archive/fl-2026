@@ -1,0 +1,257 @@
+{
+  "legislative_session": "2026",
+  "identifier": "HB 1005",
+  "title": "Determination of Mental Conditions in Judicial Proceedings",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "subject index"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Determination of Mental Conditions in Judicial Proceedings;  Provides for petitions for involuntary admission to residential services of persons with neurocognitive disorders; provides that forensic clients with neurocognitive disorder have certain rights; authorizes appointment of certain clinical social workers or mental health counselors as experts to evaluate defendants for mental competence to proceed; limits such appointment to evaluations of mental competence to proceed; defines \"neurocognitive disorder\"; provides for appointment of experts to evaluate mental condition of defendants whose suspected mental condition is neurocognitive disorder; provides for determination of whether defendant whose suspected mental condition is neurocognitive disorder is mentally competent to proceed; provides for training of such defendant in certain circumstances; provides for involuntary commitment of certain defendants determined to be incompetent to proceed due to neurocognitive disorder; provides for retention of jurisdiction over certain defendants found incompetent to proceed & ordered into forensic facility for defendants who have intellectual disabilities, autism, or neurocognitive disorders; provides for dismissal of charges without prejudice when defendant is found incompetent to proceed due to neurocognitive disorder; provides for conditional release, in certain circumstances, of defendant who is incompetent to proceed due to neurocognitive disorder; requires certain juvenile delinquency procedures for children who are incompetent to proceed because of neurocognitive disorder."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026-hb1005"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-01-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:43Z"
+      }
+    },
+    {
+      "description": "Referred to Criminal Justice Subcommittee",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:43Z"
+      }
+    },
+    {
+      "description": "Referred to Human Services Subcommittee",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:43Z"
+      }
+    },
+    {
+      "description": "Referred to Judiciary Committee",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:43Z"
+      }
+    },
+    {
+      "description": "Now in Criminal Justice Subcommittee",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:43Z"
+      }
+    },
+    {
+      "description": "1st Reading (Original Filed Version)",
+      "date": "2026-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:43Z"
+      }
+    },
+    {
+      "description": "Died in Criminal Justice Subcommittee",
+      "date": "2026-03-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-25T10:12:43Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cobb",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cobb\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "H 1005 Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026/1005/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [
+    {
+      "publication": "Florida Statues",
+      "citation": "393.11",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/393.11"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "393.115",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/393.115"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.105",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.105"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.106",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.106"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.107",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.107"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.115",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.115"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.301",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.301"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.3012",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.3012"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.302",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.302"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.3025",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.3025"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.303",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.303"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "916.304",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/916.304"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "985.19",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/985.19"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026/1005/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-25T10:12:43Z",
+    "text_extraction_latest_update": "2026-07-25T10:34:50.959316Z"
+  }
+}
